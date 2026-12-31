@@ -42,4 +42,4 @@ We may update these terms or discontinue the app at any time. Continued use afte
 
 ## Contact
 
-Questions about these terms: **[dailyhittennis@gmail.com](mailto:dailyhittennis@gmail.com)**
+Questions about these terms: **[support@dailyhittennis.com](mailto:support@dailyhittennis.com)**
