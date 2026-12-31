@@ -2,7 +2,7 @@
 
 Need help with Daily Hit, or want to report a problem?
 
-- Email: **[dailyhittennis@gmail.com](mailto:dailyhittennis@gmail.com)**
+- Email: **[support@dailyhittennis.com](mailto:support@dailyhittennis.com)**
 - Please include your device model, iOS version, and the app version shown in Settings.
 
 ## Deleting your account

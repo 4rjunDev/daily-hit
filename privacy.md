@@ -49,4 +49,4 @@ If we change this policy we will update the date above and, for material changes
 
 ## Contact
 
-Questions about this policy: **[dailyhittennis@gmail.com](mailto:dailyhittennis@gmail.com)**
+Questions about this policy: **[support@dailyhittennis.com](mailto:support@dailyhittennis.com)**
